@@ -125,6 +125,17 @@ const EXPERIENCES: Experience[] = [
       en: "Network management, hardware troubleshooting, and Hospital Management Information System (SIMRS) operator."
     },
     skills: ["Networking", "Troubleshooting", "SIMRS"]
+  },
+  {
+    id: 5,
+    role: "Web Developer",
+    company: "PT Shifthink Digital Creative",
+    period: { id: "Juli 2021 - Desember 2021", en: "July 2021 - December 2021" },
+    description: {
+      id: "Mengembangkan fitur-fitur inti untuk aplikasi berbasis web menggunakan framework Laravel.",
+      en: "Developed core features for web-based applications using the Laravel framework."
+    },
+    skills: ["Laravel", "Collaboration"]
   }
 ];
 
@@ -161,23 +172,23 @@ const SKILLS = [
 
 const TRANSLATIONS = {
   id: {
-    nav: { home: "Beranda", experience: "Pengalaman", education: "Pendidikan", skills: "Keahlian", projects: "Proyek", contact: "Kontak" },
-    hero: { availability: "Tersedia untuk Freelance & Full-time", title: "Membangun Solusi Web Modern & Inovatif.", subtitle: "Saya Renal Eki Riyanto, seorang Fullstack Web Developer yang berpengalaman dalam membangun aplikasi web yang kuat menggunakan Laravel dan Vue.js.", explorer: "Lihat Proyek", exp: "Tahun Pengalaman", projects: "Proyek Selesai", trusted: "Dipercaya oleh pengembang di seluruh dunia" },
-    expSection: { label: "Jalur Karir", title: "Pengalaman", subtitle: "Pengembang Full Stack berpengalaman dengan keahlian yang kuat dalam membangun dan memelihara aplikasi web menggunakan Laravel dan Vue.js." },
-    eduSection: { label: "Latar Belakang", title: "Riwayat Akademik", subtitle: "Pendidikan formal saya membentuk dasar pemikiran sistematis dalam pemecahan masalah teknis dan arsitektur perangkat keras.", levelLabel: "Tingkat Pendidikan", level: "Gelar Sarjana" },
-    skillSection: { title: "Senjata", subtitle: "Saya tetap di garis depan industri dengan terus belajar dan menguasai teknologi terbaru." },
-    projectSection: { label: "Portofolio", title: "Karya Terpilih", subtitle: "Lihat beberapa proyek paling menantang dan bermanfaat saya dalam pengembangan frontend, mobile, dan full-stack.", all: "Semua Proyek", caseStudy: "Lihat Studi Kasus" },
-    contactSection: { label: "Hubungi Saya", title: "Mari bangun sesuatu yang luar biasa bersama.", email: "Email Saya", phone: "Telepon Saya", location: "Lokasi", nameLabel: "Nama Lengkap", subject: "Subjek", message: "Pesan", send: "Kirim Pesan", placeholderName: "Nama Anda", placeholderEmail: "email@anda.com", placeholderSubject: "Ingin Bertanya", placeholderMessage: "Ceritakan proyek luar biasa Anda..." },
+    nav: { home: "Beranda", experience: "Pengalaman", education: "Pendidikan", skills: "Keahlian", projects: "Proyek", contact: "Kontak", resume: "CV / Resume", downloadCvId: "Unduh CV (ID)", downloadCvEn: "Unduh CV (EN)" },
+    hero: { availability: "Tersedia untuk Freelance & Full-time", title: "Saya Renal Eki Riyanto", subtitle: "Fullstack Web Developer", explorer: "Lihat Proyek", exp: "Tahun Pengalaman", projects: "Proyek Selesai", trusted: "Dipercaya untuk membangun solusi digital yang andal" },
+    expSection: { label: "Jalur Karir", title: "Pengalaman Kerja", subtitle: "Pengembang Full Stack berpengalaman dengan keahlian kuat dalam membangun aplikasi web modern menggunakan Laravel dan Vue.js." },
+    eduSection: { label: "Latar Belakang", title: "Riwayat Akademik", subtitle: "Pendidikan formal saya memberikan landasan pemikiran sistematis dalam pengembangan perangkat lunak.", levelLabel: "Tingkat Pendidikan", level: "Sarjana (S1)" },
+    skillSection: { title: "Keahlian Utama", subtitle: "Saya terus mengikuti perkembangan teknologi terbaru untuk memberikan solusi terbaik bagi klien." },
+    projectSection: { label: "Portofolio", title: "Karya Pilihan", subtitle: "Kumpulan proyek yang pernah saya kerjakan dalam pengembangan sistem informasi dan aplikasi web.", all: "Semua Proyek", caseStudy: "Lihat Detail" },
+    contactSection: { label: "Hubungi Saya", title: "Mari bangun sesuatu yang <span class=\"text-slate-400 italic\">luar biasa</span> bersama.", email: "Email", phone: "Telepon", location: "Lokasi", nameLabel: "Nama Lengkap", subject: "Subjek", message: "Pesan", send: "Kirim Pesan", placeholderName: "Nama Anda", placeholderEmail: "email@anda.com", placeholderSubject: "Konsultasi Proyek", placeholderMessage: "Ceritakan rencana proyek Anda..." },
     footer: { subtitle: "Fullstack Web Developer berbasis di Riau." }
   },
   en: {
-    nav: { home: "Home", experience: "Experience", education: "Education", skills: "Skills", projects: "Projects", contact: "Contact" },
-    hero: { availability: "Available for Freelance & Full-time", title: "Crafting Modern & Innovative Web Solutions.", subtitle: "I'm Renal Eki Riyanto, a Fullstack Web Developer experienced in building robust web applications using Laravel and Vue.js.", explorer: "Explore Projects", exp: "Years Experience", projects: "Projects Done", trusted: "Trusted by developers worldwide" },
-    expSection: { label: "Career Path", title: "Work Experience", subtitle: "Experienced Full Stack Developer with strong expertise in building and maintaining web applications using Laravel and Vue.js." },
-    eduSection: { label: "Background", title: "Academic History", subtitle: "My formal education formed the basis of systematic thinking in technical problem solving and hardware architecture.", levelLabel: "Education Level", level: "Bachelor's Degree" },
-    skillSection: { title: "Power Tools", subtitle: "I stay at the forefront of the industry by continuously learning and mastering the latest technologies." },
-    projectSection: { label: "Portfolio", title: "Selected Works", subtitle: "Take a look at some of my most challenging and rewarding projects in frontend, mobile, and full-stack development.", all: "All Projects", caseStudy: "View Case Study" },
-    contactSection: { label: "Get in Touch", title: "Let's build something amazing together.", email: "Email Me", phone: "Call Me", location: "Location", nameLabel: "Full Name", subject: "Subject", message: "Message", send: "Send Message", placeholderName: "Elon Musk", placeholderEmail: "elon@x.com", placeholderSubject: "Project Inquiry", placeholderMessage: "Tell me about your amazing project..." },
+    nav: { home: "Home", experience: "Experience", education: "Education", skills: "Skills", projects: "Projects", contact: "Contact", resume: "CV / Resume", downloadCvId: "Download CV (ID)", downloadCvEn: "Download CV (EN)" },
+    hero: { availability: "Available for Freelance & Full-time", title: "I'm Renal Eki Riyanto", subtitle: "Fullstack Web Developer", explorer: "Explore Projects", exp: "Years Experience", projects: "Projects Done", trusted: "Trusted to build reliable digital solutions" },
+    expSection: { label: "Career Path", title: "Work Experience", subtitle: "Experienced Full Stack Developer with strong expertise in building modern web applications using Laravel and Vue.js." },
+    eduSection: { label: "Background", title: "Academic History", subtitle: "My formal education provided a foundation for systematic thinking in software development.", levelLabel: "Education Level", level: "Bachelor's Degree" },
+    skillSection: { title: "Power Tools", subtitle: "I stay at the forefront of technology to provide the best solutions for every project." },
+    projectSection: { label: "Portfolio", title: "Selected Works", subtitle: "A collection of projects I've worked on in information systems and web application development.", all: "All Projects", caseStudy: "View Details" },
+    contactSection: { label: "Get in Touch", title: "Let's build something <span class=\"text-slate-400 italic\">amazing</span> together.", email: "Email Me", phone: "Call Me", location: "Location", nameLabel: "Full Name", subject: "Subject", message: "Message", send: "Send Message", placeholderName: "Your Name", placeholderEmail: "email@you.com", placeholderSubject: "Project Inquiry", placeholderMessage: "Tell me about your amazing project..." },
     footer: { subtitle: "Fullstack Web Developer based in Riau." }
   }
 };
@@ -280,13 +291,28 @@ export default function App() {
               </button>
             </div>
 
-            <motion.button 
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.95 }}
-              className="px-6 py-2.5 bg-brand text-white text-sm font-semibold rounded-xl hover:bg-brand-light transition-all shadow-md shadow-brand/10"
-            >
-              Resume
-            </motion.button>
+            <div className="flex items-center gap-2 ml-4">
+              <motion.a 
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                href="https://drive.google.com/file/d/1vaET7zAj_An-oLnq8jFVIMGFbgd--ooG/view?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-2 bg-brand text-white text-xs font-bold rounded-xl hover:bg-brand-light transition-all shadow-md shadow-brand/10 flex items-center gap-2"
+              >
+                <Download size={14} /> ID
+              </motion.a>
+              <motion.a 
+                whileHover={{ scale: 1.05 }}
+                whileTap={{ scale: 0.95 }}
+                href="https://drive.google.com/file/d/15rezxCw-mzVoKLxX-AMxXideknq-89eD/view?usp=drive_link"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-2 bg-slate-800 text-white text-xs font-bold rounded-xl hover:bg-slate-700 transition-all shadow-md shadow-slate-200 flex items-center gap-2"
+              >
+                <Download size={14} /> EN
+              </motion.a>
+            </div>
           </div>
 
           {/* Mobile Nav Toggle */}
@@ -332,9 +358,24 @@ export default function App() {
                   </div>
                 </div>
 
-                <button className="w-full py-4 bg-brand text-white font-bold rounded-2xl shadow-lg">
-                  Download CV
-                </button>
+                <div className="grid grid-cols-2 gap-4">
+                  <a 
+                    href="https://drive.google.com/file/d/1vaET7zAj_An-oLnq8jFVIMGFbgd--ooG/view?usp=sharing"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-center gap-2 py-4 bg-brand text-white font-bold rounded-2xl shadow-lg text-sm"
+                  >
+                    <Download size={18} /> {t.nav.downloadCvId}
+                  </a>
+                  <a 
+                    href="https://drive.google.com/file/d/15rezxCw-mzVoKLxX-AMxXideknq-89eD/view?usp=drive_link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-center gap-2 py-4 bg-slate-800 text-white font-bold rounded-2xl shadow-lg text-sm"
+                  >
+                    <Download size={18} /> {t.nav.downloadCvEn}
+                  </a>
+                </div>
               </div>
             </motion.div>
           )}
@@ -559,11 +600,7 @@ export default function App() {
               viewport={{ once: true }}
               className="text-4xl md:text-6xl font-bold mb-6"
             >
-              {lang === 'id' ? (
-                <>My Power <span className="text-accent underline decoration-slate-200">Tools</span>.</>
-              ) : (
-                <>{t.skillSection.title.split(' ').slice(0, -1).join(' ')} <span className="text-accent underline decoration-slate-200">{t.skillSection.title.split(' ').slice(-1)}</span>.</>
-              )}
+              {t.skillSection.title.split(' ').slice(0, -1).join(' ')} <span className="text-accent underline decoration-slate-200">{t.skillSection.title.split(' ').slice(-1)}</span>.
             </motion.h2>
             <p className="text-slate-500 text-lg">{t.skillSection.subtitle}</p>
           </div>
